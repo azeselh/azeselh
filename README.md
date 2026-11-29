@@ -1,86 +1,151 @@
-<h2 align="left">Hi 👋! My name is Azeddine and I'm a Full-stack developer, from Spain</h2>
 
-###
+<!-- HEADER -->
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=azeselh&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=azeselh&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Azeddine%20El%20Hardouzi&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer&descAlignY=55&descSize=18"/>
 </div>
 
-###
+<!-- TYPING ANIMATION -->
 
-<img align="right" height="190" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExOGEyNXFvZTdwc3ZmcWxha2F5Y3c4aXEzYWc5bDBja3dic2g0aDY2ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o6ZtpEsTeyV9O9jjy/giphy.gif"  />
+<div align="center">
+  <a href="https://github.com/azeselh">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Building+Digital+Solutions;Passionate+About+Technology;Always+Learning+New+Things" alt="Typing SVG"/>
+  </a>
+</div>
 
-###
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=azeselh&label=Profile%20views&color=bd93f9&style=flat-square" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/azeselh?label=Followers&style=flat-square&color=bd93f9" alt="Followers"/>
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+<img align="right" width="260" src="https://media0.giphy.com/media/3o6ZtpEsTeyV9O9jjy/giphy.gif" alt="Coding GIF"/>
+
+I'm **Azeddine**, a Full-Stack Developer based in Spain 🇪🇸.
+
+Passionate about software development, infrastructure and technology. I enjoy turning ideas into functional, scalable and efficient digital solutions.
+
+- 💻 Full-Stack Development
+- ⚙️ Backend & Infrastructure
+- 🐳 Containers & DevOps
+- 🌱 Always exploring new technologies
+- 🎯 Focused on building clean and efficient software
+- 🤝 Open to collaboration and new challenges
+
+<br clear="both"/>
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
 
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" height="30" alt="grafana logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="30" alt="nginx logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="30" alt="apache logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="30" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="30" alt="arduino logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unrealengine/unrealengine-original.svg" height="30" alt="unrealengine logo"  />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark"/>
 </div>
 
-###
+### Backend & Programming Languages
 
 <div align="left">
-  <a href="https://www.instagram.com/azeselh_0x0/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/azeddine-el-hardouzi-ennassiri/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://wa.me/qr/2HSAVELZYFD6J1" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="whatsapp logo"  />
-  </a>
+  <img src="https://skillicons.dev/icons?i=python,php,java&theme=dark"/>
 </div>
 
-###
+### Databases
 
-<br clear="both">
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
+</div>
 
-<img src="https://raw.githubusercontent.com/azeselh/azeselh/output/snake.svg" alt="Snake animation" />
+### DevOps & Infrastructure
 
-###
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=docker,nginx,grafana&theme=dark"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="48" alt="Apache"/>
+</div>
 
-<img align="left" src="https://profile-counter.glitch.me/azeselh/count.svg?"  />
+### Development Tools & Other Technologies
 
-###
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,androidstudio,arduino,unreal&theme=dark"/>
+</div>
 
-<br clear="both">
+---
 
-<div align="right">
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=azeselh&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=true&bg_color=0D1117&title_color=BD93F9&icon_color=BD93F9" alt="GitHub Stats"/>
+  <img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=azeselh&layout=compact&langs_count=8&theme=dracula&hide_border=true&bg_color=0D1117&title_color=BD93F9" alt="Top Languages"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=azeselh&theme=dracula&hide_border=true&background=0D1117&ring=BD93F9&fire=BD93F9&currStreakLabel=BD93F9" alt="GitHub Streak"/>
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=azeselh&bg_color=0d1117&color=bd93f9&line=bd93f9&point=ffffff&area=true&hide_border=true" alt="Activity Graph"/>
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azeselh/azeselh/output/snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/azeselh/azeselh/output/snake.svg"/>
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/azeselh/azeselh/output/snake.svg"/>
+  </picture>
+</div>
+
+---
+
+## 🎧 Recently Played on Spotify
+
+<div align="center">
   <a href="https://open.spotify.com/user/9xyjuhwnbitbdxvhxd6qp8565">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=9xyjuhwnbitbdxvhxd6qp8565&count=2&unique=true" alt="Spotify recently played"  />
+    <img src="https://spotify-recently-played-readme.vercel.app/api?user=9xyjuhwnbitbdxvhxd6qp8565&count=3&unique=true" alt="Spotify Recently Played"/>
   </a>
 </div>
 
-###
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/azeddine-el-hardouzi-ennassiri/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/azeselh_0x0/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+  <a href="https://wa.me/qr/2HSAVELZYFD6J1">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+  </a>
+  <a href="https://github.com/azeselh">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+
+  **"First, solve the problem. Then, write the code."**
+
+  — John Johnson
+
+</div>
+
+<!-- FOOTER -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>

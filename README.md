@@ -6,12 +6,12 @@
 </div>
 
 <!-- TYPING ANIMATION -->
-
 <div align="center">
   <a href="https://github.com/azeselh">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Building+Digital+Solutions;Passionate+About+Technology;Always+Learning+New+Things" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&width=750&lines=Full-Stack+Developer;DevOps+%26+Cloud+Enthusiast;Docker+%7C+Kubernetes;Azure+%7C+Google+Cloud;Networking+%26+Infrastructure;Monitoring+%26+Observability" alt="Typing SVG"/>
   </a>
 </div>
+
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=azeselh&label=Profile%20views&color=bd93f9&style=flat-square" alt="Profile views"/>
@@ -20,59 +20,79 @@
 
 ---
 
+
 ## 👨‍💻 About Me
 
 <img align="right" width="260" src="https://media0.giphy.com/media/3o6ZtpEsTeyV9O9jjy/giphy.gif" alt="Coding GIF"/>
 
-I'm **Azeddine**, a Full-Stack Developer based in Spain 🇪🇸.
+I'm **Azeddine**, a Full-Stack Developer based in Spain 🇪🇸, passionate about software engineering, cloud computing and IT infrastructure.
 
-Passionate about software development, infrastructure and technology. I enjoy turning ideas into functional, scalable and efficient digital solutions.
-
-- 💻 Full-Stack Development
-- ⚙️ Backend & Infrastructure
-- 🐳 Containers & DevOps
-- 🌱 Always exploring new technologies
-- 🎯 Focused on building clean and efficient software
-- 🤝 Open to collaboration and new challenges
+- 💻 Full-Stack Software Development
+- 🐳 DevOps & Container Orchestration
+- ☁️ Cloud Computing — Azure & Google Cloud
+- 🌐 Networking & Cisco Technologies
+- 🗄️ Database Management & Administration
+- 📊 Monitoring, Logging & Observability
+- ⚙️ Infrastructure & System Administration
+- 🚀 Building scalable and efficient solutions
+- 🌱 Continuous learning and innovation
 
 <br clear="both"/>
 
 ---
 
+
+
 ## 🛠️ Tech Stack
 
-### Frontend
+### 🎨 Frontend Development
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="Frontend technologies"/>
 </div>
 
-### Backend & Programming Languages
+### ⚙️ Backend & Programming Languages
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=python,php,java&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=python,php,java&theme=dark" alt="Backend technologies"/>
 </div>
 
-### Databases
+### 🗄️ Databases
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="MySQL and PostgreSQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original.svg" height="48" alt="MariaDB"/>
 </div>
 
-### DevOps & Infrastructure
+### 🐳 DevOps & Infrastructure
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=docker,nginx,grafana&theme=dark"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="48" alt="Apache"/>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx&theme=dark" alt="DevOps technologies"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apache/apache-original.svg" height="48" alt="Apache"/>
 </div>
 
-### Development Tools & Other Technologies
+### ☁️ Cloud Computing & Networking
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,androidstudio,arduino,unreal&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=azure,gcp&theme=dark" alt="Azure and Google Cloud"/>
+  <img src="https://cdn.simpleicons.org/cisco/1BA0D7" height="48" alt="Cisco"/>
+</div>
+
+### 📊 Monitoring & Observability
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=grafana,elasticsearch&theme=dark" alt="Grafana and Elasticsearch"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kibana/kibana-original.svg" height="48" alt="Kibana"/>
+</div>
+
+### 🔧 Development Tools & Other Technologies
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,androidstudio,arduino,unreal&theme=dark" alt="Development tools"/>
 </div>
 
 ---
+
 
 ## 📊 GitHub Analytics
 
